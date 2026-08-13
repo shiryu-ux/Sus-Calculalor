@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base backgrounds -->
+    <color name="bg_top">#1A1230</color>
+    <color name="bg_bottom">#0B0714</color>
+    <color name="surface_card">#221A3A</color>
+    <color name="surface_card_light">#2C2249</color>
+
+    <!-- Accent gradient (violet -> pink) -->
+    <color name="accent_start">#8A2BE2</color>
+    <color name="accent_end">#FF3D9A</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B7ADD1</color>
+    <color name="text_muted">#6F6690</color>
+
+    <!-- Buttons -->
+    <color name="btn_number_bg">#231B3D</color>
+    <color name="btn_number_bg_pressed">#3A2E5E</color>
+    <color name="btn_operator_bg">#2E2450</color>
+    <color name="btn_operator_bg_pressed">#453770</color>
+
+    <!-- Misc -->
+    <color name="divider">#332A52</color>
+    <color name="gold">#FFD166</color>
+    <color name="overlay_scrim">#CC0B0714</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

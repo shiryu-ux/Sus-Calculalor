@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "com.example.coolcalc.app-debug-31:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.coolcalc.app-main-33:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.coolcalc.app-debug-31:/layout_activity_main.xml.flat",
+        "source": "com.example.coolcalc.app-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.coolcalc.app-debug-31:/drawable_bg_btn_operator.xml.flat",
+        "source": "com.example.coolcalc.app-main-33:/drawable/bg_btn_operator.xml"
+    },
+    {
+        "merged": "com.example.coolcalc.app-debug-31:/drawable_bg_screen_gradient.xml.flat",
+        "source": "com.example.coolcalc.app-main-33:/drawable/bg_screen_gradient.xml"
+    },
+    {
+        "merged": "com.example.coolcalc.app-debug-31:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.coolcalc.app-main-33:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.coolcalc.app-debug-31:/layout_dialog_subscription.xml.flat",
+        "source": "com.example.coolcalc.app-main-33:/layout/dialog_subscription.xml"
+    },
+    {
+        "merged": "com.example.coolcalc.app-debug-31:/drawable_bg_btn_number.xml.flat",
+        "source": "com.example.coolcalc.app-main-33:/drawable/bg_btn_number.xml"
+    },
+    {
+        "merged": "com.example.coolcalc.app-debug-31:/drawable_bg_btn_clear.xml.flat",
+        "source": "com.example.coolcalc.app-main-33:/drawable/bg_btn_clear.xml"
+    },
+    {
+        "merged": "com.example.coolcalc.app-debug-31:/drawable_bg_btn_equal.xml.flat",
+        "source": "com.example.coolcalc.app-main-33:/drawable/bg_btn_equal.xml"
+    },
+    {
+        "merged": "com.example.coolcalc.app-debug-31:/drawable_bg_plan_card_selected.xml.flat",
+        "source": "com.example.coolcalc.app-main-33:/drawable/bg_plan_card_selected.xml"
+    },
+    {
+        "merged": "com.example.coolcalc.app-debug-31:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.coolcalc.app-main-33:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.coolcalc.app-debug-31:/drawable_bg_display_card.xml.flat",
+        "source": "com.example.coolcalc.app-main-33:/drawable/bg_display_card.xml"
+    },
+    {
+        "merged": "com.example.coolcalc.app-debug-31:/drawable_bg_btn_close.xml.flat",
+        "source": "com.example.coolcalc.app-main-33:/drawable/bg_btn_close.xml"
+    },
+    {
+        "merged": "com.example.coolcalc.app-debug-31:/drawable_bg_badge.xml.flat",
+        "source": "com.example.coolcalc.app-main-33:/drawable/bg_badge.xml"
+    },
+    {
+        "merged": "com.example.coolcalc.app-debug-31:/drawable_bg_btn_subscribe.xml.flat",
+        "source": "com.example.coolcalc.app-main-33:/drawable/bg_btn_subscribe.xml"
+    },
+    {
+        "merged": "com.example.coolcalc.app-debug-31:/drawable_bg_dialog_card.xml.flat",
+        "source": "com.example.coolcalc.app-main-33:/drawable/bg_dialog_card.xml"
+    },
+    {
+        "merged": "com.example.coolcalc.app-debug-31:/drawable_bg_plan_card.xml.flat",
+        "source": "com.example.coolcalc.app-main-33:/drawable/bg_plan_card.xml"
+    }
+]

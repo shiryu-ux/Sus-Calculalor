@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Calculator</string>
+
+    <string name="sub_title">Unlock Nova Pro</string>
+    <string name="sub_subtitle">Get instant results, unlimited calculation history and a distraction-free display.</string>
+    <string name="plan_monthly">Monthly</string>
+    <string name="plan_monthly_price">$2.99 / month</string>
+    <string name="plan_yearly">Yearly</string>
+    <string name="plan_yearly_price">$19.99 / year</string>
+    <string name="plan_yearly_badge">BEST VALUE</string>
+    <string name="subscribe_now">Subscribe Now</string>
+    <string name="maybe_later">Maybe later</string>
+    <string name="payment_demo_toast">Demo only — no real payment is processed 🙂</string>
+
+    <string name="icon_close">✕</string>
+    <string name="icon_lock">🔒</string>
+
+    <!-- Calculator Strings -->
+    <string name="error">Error</string>
+    <string name="history_with_equals">%1$s =</string>
+    <string name="checking_status">Checking subscription status…</string>
+    <string name="digit_0">0</string>
+    <string name="digit_1">1</string>
+    <string name="digit_2">2</string>
+    <string name="digit_3">3</string>
+    <string name="digit_4">4</string>
+    <string name="digit_5">5</string>
+    <string name="digit_6">6</string>
+    <string name="digit_7">7</string>
+    <string name="digit_8">8</string>
+    <string name="digit_9">9</string>
+    <string name="op_plus">+</string>
+    <string name="op_minus">−</string>
+    <string name="op_multiply">×</string>
+    <string name="op_divide">÷</string>
+    <string name="paren_open">(</string>
+    <string name="paren_close">)</string>
+    <string name="clear">AC</string>
+    <string name="backspace">⌫</string>
+    <string name="equal">=</string>
+    <string name="dot">.</string>
+</resources>

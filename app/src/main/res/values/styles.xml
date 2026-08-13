@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="CalcButtonBase">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">0dp</item>
+        <item name="android:layout_columnWeight">1</item>
+        <item name="android:layout_rowWeight">1</item>
+        <item name="android:layout_margin">7dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="CalcNumber" parent="CalcButtonBase">
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+
+    <style name="CalcOperator" parent="CalcButtonBase">
+        <item name="android:textColor">@color/accent_end</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="CalcOperatorMuted" parent="CalcButtonBase">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
+    <style name="CalcEqual" parent="CalcButtonBase">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">26sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+</resources>

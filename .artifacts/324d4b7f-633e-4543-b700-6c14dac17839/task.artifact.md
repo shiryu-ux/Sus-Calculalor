@@ -1,0 +1,5 @@
+- [x] Update `strings.xml` with necessary resources
+- [x] Fix warnings and errors in `activity_main.xml`
+- [x] Fix warnings and errors in `MainActivity.java`
+- [x] Fix warnings and errors in `SubscriptionDialog.java`
+- [x] Verify changes with `analyze_file`

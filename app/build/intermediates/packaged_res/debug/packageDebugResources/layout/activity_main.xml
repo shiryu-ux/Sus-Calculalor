@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_screen_gradient"
+    android:padding="20dp">
+
+    <!-- App title -->
+    <TextView
+        android:id="@+id/tvAppName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="@string/app_name"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.05"
+        android:textColor="@color/text_secondary"
+        android:textSize="16sp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <View
+        android:id="@+id/dotStatus"
+        android:layout_width="8dp"
+        android:layout_height="8dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_btn_equal"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Display card -->
+    <androidx.cardview.widget.CardView
+        android:id="@+id/displayCard"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="24dp"
+        app:cardBackgroundColor="@color/surface_card"
+        app:cardCornerRadius="28dp"
+        app:cardElevation="0dp"
+        app:layout_constraintTop_toBottomOf="@id/tvAppName"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.26">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:gravity="bottom|end"
+            android:padding="24dp">
+
+            <TextView
+                android:id="@+id/tvHistory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="end"
+                android:text=""
+                android:textColor="@color/text_muted"
+                android:textSize="18sp"
+                android:maxLines="1"
+                android:ellipsize="start" />
+
+            <TextView
+                android:id="@+id/tvDisplay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:gravity="end"
+                android:text="0"
+                android:textColor="@color/text_primary"
+                android:fontFamily="sans-serif-light"
+                android:textSize="52sp"
+                android:maxLines="1"
+                android:ellipsize="start" />
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+    <!-- Button grid -->
+    <GridLayout
+        android:id="@+id/buttonGrid"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="12dp"
+        android:columnCount="4"
+        android:rowCount="5"
+        android:alignmentMode="alignBounds"
+        app:layout_constraintTop_toBottomOf="@id/displayCard"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- Row 1: AC  ( )  %  ÷ -->
+        <TextView android:id="@+id/btnClear" style="@style/CalcOperatorMuted" android:text="AC" android:background="@drawable/bg_btn_clear" android:textColor="@color/gold"/>
+        <TextView android:id="@+id/btnParenOpen" style="@style/CalcOperatorMuted" android:text="(" android:background="@drawable/bg_btn_operator"/>
+        <TextView android:id="@+id/btnParenClose" style="@style/CalcOperatorMuted" android:text=")" android:background="@drawable/bg_btn_operator"/>
+        <TextView android:id="@+id/btnDivide" style="@style/CalcOperator" android:text="÷" android:background="@drawable/bg_btn_operator"/>
+
+        <!-- Row 2: 7 8 9 × -->
+        <TextView android:id="@+id/btn7" style="@style/CalcNumber" android:text="7" android:background="@drawable/bg_btn_number"/>
+        <TextView android:id="@+id/btn8" style="@style/CalcNumber" android:text="8" android:background="@drawable/bg_btn_number"/>
+        <TextView android:id="@+id/btn9" style="@style/CalcNumber" android:text="9" android:background="@drawable/bg_btn_number"/>
+        <TextView android:id="@+id/btnMultiply" style="@style/CalcOperator" android:text="×" android:background="@drawable/bg_btn_operator"/>
+
+        <!-- Row 3: 4 5 6 - -->
+        <TextView android:id="@+id/btn4" style="@style/CalcNumber" android:text="4" android:background="@drawable/bg_btn_number"/>
+        <TextView android:id="@+id/btn5" style="@style/CalcNumber" android:text="5" android:background="@drawable/bg_btn_number"/>
+        <TextView android:id="@+id/btn6" style="@style/CalcNumber" android:text="6" android:background="@drawable/bg_btn_number"/>
+        <TextView android:id="@+id/btnMinus" style="@style/CalcOperator" android:text="−" android:background="@drawable/bg_btn_operator"/>
+
+        <!-- Row 4: 1 2 3 + -->
+        <TextView android:id="@+id/btn1" style="@style/CalcNumber" android:text="1" android:background="@drawable/bg_btn_number"/>
+        <TextView android:id="@+id/btn2" style="@style/CalcNumber" android:text="2" android:background="@drawable/bg_btn_number"/>
+        <TextView android:id="@+id/btn3" style="@style/CalcNumber" android:text="3" android:background="@drawable/bg_btn_number"/>
+        <TextView android:id="@+id/btnPlus" style="@style/CalcOperator" android:text="+" android:background="@drawable/bg_btn_operator"/>
+
+        <!-- Row 5: ⌫ 0 . = -->
+        <TextView android:id="@+id/btnBackspace" style="@style/CalcOperatorMuted" android:text="⌫" android:background="@drawable/bg_btn_operator"/>
+        <TextView android:id="@+id/btn0" style="@style/CalcNumber" android:text="0" android:background="@drawable/bg_btn_number"/>
+        <TextView android:id="@+id/btnDot" style="@style/CalcNumber" android:text="." android:background="@drawable/bg_btn_number"/>
+        <TextView android:id="@+id/btnEqual" style="@style/CalcEqual" android:text="=" android:background="@drawable/bg_btn_equal"/>
+
+    </GridLayout>
+
+    <!-- Fake "checking subscription" overlay -->
+    <LinearLayout
+        android:id="@+id/checkingOverlay"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/overlay_scrim"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:visibility="gone"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ProgressBar
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:indeterminateTint="@color/accent_end" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Checking subscription status…"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

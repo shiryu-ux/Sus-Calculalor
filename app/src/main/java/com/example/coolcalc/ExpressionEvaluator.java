@@ -27,7 +27,11 @@ public class ExpressionEvaluator {
     }
 
     private boolean eat(int charToEat) {
-        while (ch == ' ') nextChar();
+        if (ch == ' ') {
+            do {
+                nextChar();
+            } while (ch == ' ');
+        }
         if (ch == charToEat) {
             nextChar();
             return true;
@@ -51,7 +55,7 @@ public class ExpressionEvaluator {
 
     private double parseExpression() {
         double x = parseTerm();
-        for (;;) {
+        while (true) {
             if (eat('+')) x += parseTerm();
             else if (eat('-')) x -= parseTerm();
             else return x;
@@ -60,7 +64,7 @@ public class ExpressionEvaluator {
 
     private double parseTerm() {
         double x = parseFactor();
-        for (;;) {
+        while (true) {
             if (eat('*')) x *= parseFactor();
             else if (eat('/')) {
                 double denom = parseFactor();

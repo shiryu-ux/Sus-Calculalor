@@ -29,7 +29,9 @@ android {
 
 dependencies {
     implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'androidx.emoji2:emoji2-views-integration:1.4.0'
     implementation 'com.google.android.material:material:1.11.0'
-    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.constraintlayout:constraintlayout:2.2.2'
+    implementation 'androidx.constraintlayout:constraintlayout-core:1.1.2'
     implementation 'androidx.cardview:cardview:1.0.0'
 }

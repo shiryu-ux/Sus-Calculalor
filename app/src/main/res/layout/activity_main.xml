@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/bg_screen_gradient"
-    android:padding="20dp">
+    android:padding="20dp"
+    tools:context=".MainActivity">
 
     <!-- App title -->
     <TextView
@@ -58,7 +60,8 @@
                 android:text=""
                 android:textColor="@color/text_muted"
                 android:textSize="18sp"
-                android:singleLine="true" />
+                android:singleLine="true"
+                android:ellipsize="start" />
 
             <TextView
                 android:id="@+id/tvDisplay"
@@ -70,7 +73,8 @@
                 android:textColor="@color/text_primary"
                 app:fontFamily="sans-serif-light"
                 android:textSize="52sp"
-                android:singleLine="true" />
+                android:singleLine="true"
+                android:ellipsize="start" />
 
         </LinearLayout>
     </androidx.cardview.widget.CardView>

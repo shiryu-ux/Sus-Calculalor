@@ -1,0 +1,3 @@
+- [x] Update dependencies in `app/build.gradle`
+- [x] Verify changes
+- [x] Create walkthrough
